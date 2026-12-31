@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Deep Reading"
+  short_description: "多语种文献精读，逐项核对原文证据，生成综述笔记与精简结论卡"
+  default_prompt: "用 $literature-deep-reading 精读这篇论文，按我的研究主题核对关键图表、结果和外推边界，生成两份笔记。"
